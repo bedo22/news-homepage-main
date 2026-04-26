@@ -448,7 +448,8 @@ body.nav-open .site-nav {
 
 .story-card__image {
   width: 6.25rem; /* 100px */
-  aspect-ratio: 100 / 127;
+  height: 7.9375rem; /* 127px — explicit to override HTML height="254" attr */
+  aspect-ratio: auto;
   object-fit: cover;
 }
 
@@ -569,7 +570,10 @@ body.nav-open .site-nav {
   }
 
   .hero-feature__media img {
-    aspect-ratio: 730 / 300;
+    width: 100%;
+    height: 18.75rem; /* 300px — explicit to override HTML height="600" attr */
+    aspect-ratio: auto;
+    object-fit: cover;
   }
 
   /* Hero content splits into title | body columns (350px title + remaining body) */
