@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="A responsive news homepage built with semantic HTML, mobile-first CSS, and accessible vanilla JavaScript."
+  >
+  <link
+    rel="icon"
+    type="image/png"
+    sizes="32x32"
+    href="./assets/images/favicon-32x32.png"
+  >
+  <link rel="stylesheet" href="./styles.css">
+  <title>Frontend Mentor | News homepage</title>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="page">
+    <!-- Nav stays in DOM at all times; CSS/JS toggle mobile drawer vs desktop inline -->
+    <header class="site-header">
+      <a class="site-header__logo" href="./index.html">
+        <img src="./assets/images/logo.svg" alt="News homepage" width="65" height="40">
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-navigation"
+        aria-label="Open menu"
+      >
+        <img src="./assets/images/icon-menu.svg" alt="" width="40" height="17">
+      </button>
+
+      <nav class="site-nav" id="site-navigation" aria-label="Primary">
+        <button class="nav-close" type="button" aria-label="Close menu">
+          <img src="./assets/images/icon-menu-close.svg" alt="" width="32" height="31">
+        </button>
+
+        <ul class="nav-list">
+          <li><a class="nav-link" href="./index.html">Home</a></li>
+          <li><a class="nav-link" href="./index.html">New</a></li>
+          <li><a class="nav-link" href="./index.html">Popular</a></li>
+          <li><a class="nav-link" href="./index.html">Trending</a></li>
+          <li><a class="nav-link" href="./index.html">Categories</a></li>
+        </ul>
+      </nav>
+
+      <div class="menu-overlay" aria-hidden="true"></div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero-layout" aria-labelledby="hero-title">
+        <article class="hero-feature">
+          <picture class="hero-feature__media">
+            <source
+              media="(min-width: 62rem)"
+              srcset="./assets/images/image-web-3-desktop.jpg"
+            >
+            <img
+              src="./assets/images/image-web-3-mobile.jpg"
+              alt="Abstract illustration of colorful geometric shapes"
+              width="686"
+              height="600"
+            >
+          </picture>
+
+          <div class="hero-feature__content">
+            <h1 class="hero-feature__title" id="hero-title">
+              The Bright Future of Web 3.0?
+            </h1>
+
+            <div class="hero-feature__body">
+              <p class="hero-feature__description">
+                We dive into the next evolution of the web that claims to put the power of the
+                platforms back into the hands of the people. But is it really fulfilling its promise?
+              </p>
+
+              <a
+                class="button"
+                href="./index.html"
+                aria-label="Read more about the bright future of Web 3.0"
+              >
+                Read More
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <aside class="new-sidebar" aria-labelledby="new-articles-title">
+          <h2 class="new-sidebar__title" id="new-articles-title">New</h2>
+
+          <div class="new-sidebar__list">
+            <article class="new-sidebar__item">
+              <h3 class="new-sidebar__heading">
+                <a class="new-sidebar__link" href="./index.html">
+                  Hydrogen VS Electric Cars
+                </a>
+              </h3>
+              <p class="new-sidebar__summary">
+                Will hydrogen-fueled cars ever catch up to EVs?
+              </p>
+            </article>
+
+            <article class="new-sidebar__item">
+              <h3 class="new-sidebar__heading">
+                <a class="new-sidebar__link" href="./index.html">
+                  The Downsides of AI Artistry
+                </a>
+              </h3>
+              <p class="new-sidebar__summary">
+                What are the possible adverse effects of on-demand AI image generation?
+              </p>
+            </article>
+
+            <article class="new-sidebar__item">
+              <h3 class="new-sidebar__heading">
+                <a class="new-sidebar__link" href="./index.html">
+                  Is VC Funding Drying Up?
+                </a>
+              </h3>
+              <p class="new-sidebar__summary">
+                Private funding by VC firms is down 50% YOY. We take a look at what that means.
+              </p>
+            </article>
+          </div>
+        </aside>
+      </section>
+
+      <section class="top-stories-section" aria-labelledby="top-stories-heading">
+        <!-- Visually hidden heading gives this section an accessible name -->
+        <h2 class="sr-only" id="top-stories-heading">Top stories</h2>
+
+        <ol class="story-list">
+          <li>
+            <article class="story-card">
+              <img
+                class="story-card__image"
+                src="./assets/images/image-retro-pcs.jpg"
+                alt="Retro desktop computer setup"
+                width="200"
+                height="254"
+              >
+              <div class="story-card__content">
+                <p class="story-card__number">01</p>
+                <h3 class="story-card__title">
+                  <a class="story-card__link" href="./index.html">Reviving Retro PCs</a>
+                </h3>
+                <p class="story-card__description">
+                  What happens when old PCs are given modern upgrades?
+                </p>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="story-card">
+              <img
+                class="story-card__image"
+                src="./assets/images/image-top-laptops.jpg"
+                alt="Close-up view of a red laptop keyboard"
+                width="200"
+                height="254"
+              >
+              <div class="story-card__content">
+                <p class="story-card__number">02</p>
+                <h3 class="story-card__title">
+                  <a class="story-card__link" href="./index.html">Top 10 Laptops of 2022</a>
+                </h3>
+                <p class="story-card__description">
+                  Our best picks for various needs and budgets.
+                </p>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="story-card">
+              <img
+                class="story-card__image"
+                src="./assets/images/image-gaming-growth.jpg"
+                alt="Hands holding a game controller with a monitor in the background"
+                width="200"
+                height="254"
+              >
+              <div class="story-card__content">
+                <p class="story-card__number">03</p>
+                <h3 class="story-card__title">
+                  <a class="story-card__link" href="./index.html">The Growth of Gaming</a>
+                </h3>
+                <p class="story-card__description">
+                  How the pandemic has sparked fresh opportunities.
+                </p>
+              </div>
+            </article>
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener">Frontend Mentor</a>.
+      Coded by <a href="#">Abderahman Khaled</a>.
+    </footer>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
